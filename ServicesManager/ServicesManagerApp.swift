@@ -24,13 +24,7 @@ struct ServicesManagerApp: App {
                     .keyboardShortcut("t")
             }
             FindCommands()
-            CommandGroup(after: .appInfo) {
-                CheckForUpdatesButton("Check for Updates…", updater: appDelegate.updater)
-            }
-        }
-
-        Settings {
-            UpdatesSettings(updater: appDelegate.updater)
+            UpdateCommands(updater: appDelegate.updater)
         }
     }
 }
